@@ -1,0 +1,153 @@
+{
+  "fuente": "Pareos R1 y clasificación de Longshanks facilitados por el organizador",
+  "etapa": 1,
+  "rondas": [
+    {
+      "ronda": 1,
+      "estado": "Finalizada",
+      "partidas": [
+        {
+          "mesa": 1,
+          "jugador_a": "Overlordhobbystudio",
+          "jugador_b": "Wizard Izzet",
+          "vp_a": 77,
+          "vp_b": 79,
+          "ganador": "Wizard Izzet",
+          "resultado": "77 – 79 · Ganador: Wizard Izzet"
+        },
+        {
+          "mesa": 2,
+          "jugador_a": "jack1989",
+          "jugador_b": "LordCommander",
+          "vp_a": 100,
+          "vp_b": 17,
+          "ganador": "jack1989",
+          "resultado": "100 – 17 · Ganador: jack1989"
+        },
+        {
+          "mesa": 3,
+          "jugador_a": "Aristo Plays",
+          "jugador_b": "s3pt1muz",
+          "vp_a": 69,
+          "vp_b": 31,
+          "ganador": "Aristo Plays",
+          "resultado": "69 – 31 · Ganador: Aristo Plays"
+        },
+        {
+          "mesa": 4,
+          "jugador_a": "Gerardo Cruz",
+          "jugador_b": "Vozzloo",
+          "vp_a": 49,
+          "vp_b": 55,
+          "ganador": "Vozzloo",
+          "resultado": "49 – 55 · Ganador: Vozzloo"
+        },
+        {
+          "mesa": 5,
+          "jugador_a": "Pipe004",
+          "jugador_b": "DavidTheGreen",
+          "vp_a": 77,
+          "vp_b": 95,
+          "ganador": "DavidTheGreen",
+          "resultado": "77 – 95 · Ganador: DavidTheGreen"
+        },
+        {
+          "mesa": 6,
+          "jugador_a": "DonDiego",
+          "jugador_b": "ArgosWH",
+          "vp_a": 52,
+          "vp_b": 83,
+          "ganador": "ArgosWH",
+          "resultado": "52 – 83 · Ganador: ArgosWH"
+        },
+        {
+          "mesa": 7,
+          "jugador_a": "Infante",
+          "jugador_b": "TMONKEY",
+          "vp_a": 80,
+          "vp_b": 70,
+          "ganador": "Infante",
+          "resultado": "80 – 70 · Ganador: Infante"
+        },
+        {
+          "mesa": 8,
+          "jugador_a": "Flan X Agan",
+          "jugador_b": "Carlos Orellana",
+          "vp_a": 92,
+          "vp_b": 94,
+          "ganador": "Carlos Orellana",
+          "resultado": "92 – 94 · Ganador: Carlos Orellana"
+        },
+        {
+          "mesa": 9,
+          "jugador_a": "AltairVanRiessen",
+          "jugador_b": "Kristoffer Espinoza",
+          "vp_a": 15,
+          "vp_b": 100,
+          "ganador": "Kristoffer Espinoza",
+          "resultado": "15 – 100 · Ganador: Kristoffer Espinoza"
+        }
+      ]
+    },
+    {
+      "ronda": 2,
+      "estado": "En curso",
+      "partidas": [
+        {
+          "mesa": 1,
+          "jugador_a": "Gerardo Cruz",
+          "jugador_b": "Pipe004",
+          "resultado": "Pendiente"
+        },
+        {
+          "mesa": 2,
+          "jugador_a": "DavidTheGreen",
+          "jugador_b": "Infante",
+          "resultado": "Pendiente"
+        },
+        {
+          "mesa": 3,
+          "jugador_a": "Flan X Agan",
+          "jugador_b": "Overlordhobbystudio",
+          "resultado": "Pendiente"
+        },
+        {
+          "mesa": 4,
+          "jugador_a": "Wizard Izzet",
+          "jugador_b": "Carlos Orellana",
+          "resultado": "Pendiente"
+        },
+        {
+          "mesa": 5,
+          "jugador_a": "DonDiego",
+          "jugador_b": "s3pt1muz",
+          "resultado": "Pendiente"
+        },
+        {
+          "mesa": 6,
+          "jugador_a": "LordCommander",
+          "jugador_b": "AltairVanRiessen",
+          "resultado": "Pendiente"
+        },
+        {
+          "mesa": 7,
+          "jugador_a": "ArgosWH",
+          "jugador_b": "Vozzloo",
+          "resultado": "Pendiente"
+        },
+        {
+          "mesa": 8,
+          "jugador_a": "Aristo Plays",
+          "jugador_b": "TMONKEY",
+          "resultado": "Pendiente"
+        },
+        {
+          "mesa": 9,
+          "jugador_a": "Kristoffer Espinoza",
+          "jugador_b": "jack1989",
+          "resultado": "Pendiente"
+        }
+      ]
+    }
+  ]
+}

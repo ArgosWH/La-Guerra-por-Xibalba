@@ -1,19 +1,11 @@
-ACTUALIZACIÓN XIBALBA — HISTORIAL DE RONDAS 1 Y 2
+XIBALBA — ACTUALIZACION CORREGIDA
 
-ARCHIVOS PARA COPIAR A LA RAÍZ DEL REPOSITORIO:
-- index.html
-- assets/historial-pareos.json
+1. En GitHub Desktop: Fetch origin y, si corresponde, Pull origin.
+2. Show in Explorer.
+3. Copia index.html y la carpeta assets de este ZIP al repositorio local, aceptando reemplazar los archivos existentes.
+4. Comprueba que GitHub Desktop muestre index.html, assets/clasificacion-ronda-1.json y assets/historial-pareos.json.
+5. Commit to main y Push origin.
+6. Abre la pagina y recarga con Ctrl+F5.
 
-Mantén todos los demás archivos de tu repositorio. No borres assets.
-
-PASOS EN GITHUB DESKTOP:
-1. Fetch origin (y Pull origin si aparece).
-2. Repository > Show in Explorer.
-3. Copia index.html y la carpeta assets de este ZIP a esa carpeta; acepta reemplazar index.html.
-4. Comprueba que GitHub Desktop detecta 2 archivos cambiados o nuevos.
-5. Summary: Historial de resultados R1 y pareos R2
-6. Commit to main; después Push origin.
-7. Abre la web y Ctrl+F5; en Pareos elige Ronda 1 o Ronda 2.
-
-Ronda 1: 9 partidas con los VP de ambos jugadores y ganador, reconstruidos de los pareos R1 y la clasificación R1 facilitada. Ronda 2: 9 pareos pendientes.
-Los demás datos (comandantes, listas, reglamento, prólogo) se conservan sin cambios.
+NO borres otros archivos. Este ZIP no reemplaza las listas ni el prologo.
+Incluye standings tras R1 y pareos/resultados de R1 y R2.

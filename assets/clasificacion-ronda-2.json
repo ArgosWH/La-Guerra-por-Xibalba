@@ -1,0 +1,205 @@
+{
+  "etapa": 1,
+  "ronda_cerrada": 2,
+  "fuente": "Longshanks (captura compartida por organizador)",
+  "posiciones": [
+    {
+      "posicion": 1,
+      "nombre": "Carlos Orellana",
+      "id": 72948,
+      "pc": 6,
+      "victorias": 2,
+      "derrotas": 0,
+      "empates": 0,
+      "vp": 187,
+      "jugadas": 2
+    },
+    {
+      "posicion": 2,
+      "nombre": "Kristoffer Espinoza",
+      "id": 72832,
+      "pc": 6,
+      "victorias": 2,
+      "derrotas": 0,
+      "empates": 0,
+      "vp": 181,
+      "jugadas": 2
+    },
+    {
+      "posicion": 3,
+      "nombre": "Infante",
+      "id": 72859,
+      "pc": 6,
+      "victorias": 2,
+      "derrotas": 0,
+      "empates": 0,
+      "vp": 172,
+      "jugadas": 2
+    },
+    {
+      "posicion": 4,
+      "nombre": "ArgosWH",
+      "id": 71803,
+      "pc": 6,
+      "victorias": 2,
+      "derrotas": 0,
+      "empates": 0,
+      "vp": 167,
+      "jugadas": 2
+    },
+    {
+      "posicion": 5,
+      "nombre": "Aristo Plays",
+      "id": 72865,
+      "pc": 6,
+      "victorias": 2,
+      "derrotas": 0,
+      "empates": 0,
+      "vp": 164,
+      "jugadas": 2
+    },
+    {
+      "posicion": 6,
+      "nombre": "Pipe004",
+      "id": 71836,
+      "pc": 4,
+      "victorias": 1,
+      "derrotas": 1,
+      "empates": 0,
+      "vp": 166,
+      "jugadas": 2
+    },
+    {
+      "posicion": 7,
+      "nombre": "Overlordhobbystudio",
+      "id": 71823,
+      "pc": 4,
+      "victorias": 1,
+      "derrotas": 1,
+      "empates": 0,
+      "vp": 159,
+      "jugadas": 2
+    },
+    {
+      "posicion": 8,
+      "nombre": "Wizard Izzet",
+      "id": 71833,
+      "pc": 4,
+      "victorias": 1,
+      "derrotas": 1,
+      "empates": 0,
+      "vp": 138,
+      "jugadas": 2
+    },
+    {
+      "posicion": 9,
+      "nombre": "jack1989",
+      "id": 72863,
+      "pc": 4,
+      "victorias": 1,
+      "derrotas": 1,
+      "empates": 0,
+      "vp": 133,
+      "jugadas": 2
+    },
+    {
+      "posicion": 10,
+      "nombre": "Vozzloo",
+      "id": 71805,
+      "pc": 4,
+      "victorias": 1,
+      "derrotas": 1,
+      "empates": 0,
+      "vp": 118,
+      "jugadas": 2
+    },
+    {
+      "posicion": 11,
+      "nombre": "DavidTheGreen",
+      "id": 71834,
+      "pc": 4,
+      "victorias": 1,
+      "derrotas": 1,
+      "empates": 0,
+      "vp": 113,
+      "jugadas": 2
+    },
+    {
+      "posicion": 12,
+      "nombre": "DonDiego",
+      "id": 71826,
+      "pc": 4,
+      "victorias": 1,
+      "derrotas": 1,
+      "empates": 0,
+      "vp": 82,
+      "jugadas": 2
+    },
+    {
+      "posicion": 13,
+      "nombre": "LordCommander",
+      "id": 71828,
+      "pc": 3,
+      "victorias": 0,
+      "derrotas": 1,
+      "empates": 1,
+      "vp": 67,
+      "jugadas": 2
+    },
+    {
+      "posicion": 14,
+      "nombre": "AltairVanRiessen",
+      "id": 72950,
+      "pc": 3,
+      "victorias": 0,
+      "derrotas": 1,
+      "empates": 1,
+      "vp": 65,
+      "jugadas": 2
+    },
+    {
+      "posicion": 15,
+      "nombre": "Flan X Agan",
+      "id": 72910,
+      "pc": 2,
+      "victorias": 0,
+      "derrotas": 2,
+      "empates": 0,
+      "vp": 171,
+      "jugadas": 2
+    },
+    {
+      "posicion": 16,
+      "nombre": "TMONKEY",
+      "id": 71830,
+      "pc": 2,
+      "victorias": 0,
+      "derrotas": 2,
+      "empates": 0,
+      "vp": 154,
+      "jugadas": 2
+    },
+    {
+      "posicion": 17,
+      "nombre": "Gerardo Cruz",
+      "id": 72949,
+      "pc": 2,
+      "victorias": 0,
+      "derrotas": 2,
+      "empates": 0,
+      "vp": 115,
+      "jugadas": 2
+    },
+    {
+      "posicion": 18,
+      "nombre": "s3pt1muz",
+      "id": 72882,
+      "pc": 2,
+      "victorias": 0,
+      "derrotas": 2,
+      "empates": 0,
+      "vp": 46,
+      "jugadas": 2
+    }
+  ]
+}

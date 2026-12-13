@@ -1,5 +1,5 @@
 {
-  "fuente": "Longshanks: resultados R1 y R2 reconstruidos de VP acumulados; pareos R3 de captura.",
+  "fuente": "Longshanks: historial R1 y R2 conservado; resultados R3 y pareos R4 de capturas compartidas por el organizador.",
   "etapa": 1,
   "rondas": [
     {
@@ -17,12 +17,12 @@
         },
         {
           "mesa": 2,
-          "jugador_a": "jack1989",
+          "jugador_a": "jakc1989",
           "jugador_b": "LordCommander",
           "vp_a": 100,
           "vp_b": 17,
-          "ganador": "jack1989",
-          "resultado": "100 – 17 · Ganador: jack1989"
+          "ganador": "jakc1989",
+          "resultado": "100 – 17 · Ganador: jakc1989"
         },
         {
           "mesa": 3,
@@ -168,7 +168,7 @@
         {
           "mesa": 9,
           "jugador_a": "Kristoffer Espinoza",
-          "jugador_b": "jack1989",
+          "jugador_b": "jakc1989",
           "resultado": "81 – 33 · Ganador: Kristoffer Espinoza",
           "vp_a": 81,
           "vp_b": 33,
@@ -178,60 +178,147 @@
     },
     {
       "ronda": 3,
-      "estado": "En curso",
+      "estado": "Finalizada",
       "partidas": [
         {
           "mesa": 1,
           "jugador_a": "AltairVanRiessen",
           "jugador_b": "s3pt1muz",
-          "resultado": "Pendiente"
+          "resultado": "50 – 50 · Empate",
+          "vp_a": 50,
+          "vp_b": 50,
+          "ganador": null
         },
         {
           "mesa": 2,
           "jugador_a": "Vozzloo",
           "jugador_b": "Overlordhobbystudio",
-          "resultado": "Pendiente"
+          "resultado": "44 – 74 · Ganador: Overlordhobbystudio",
+          "vp_a": 44,
+          "vp_b": 74,
+          "ganador": "Overlordhobbystudio"
         },
         {
           "mesa": 3,
           "jugador_a": "LordCommander",
           "jugador_b": "Gerardo Cruz",
-          "resultado": "Pendiente"
+          "resultado": "30 – 70 · Ganador: Gerardo Cruz",
+          "vp_a": 30,
+          "vp_b": 70,
+          "ganador": "Gerardo Cruz"
         },
         {
           "mesa": 4,
           "jugador_a": "ArgosWH",
           "jugador_b": "Infante",
-          "resultado": "Pendiente"
+          "resultado": "75 – 90 · Ganador: Infante",
+          "vp_a": 75,
+          "vp_b": 90,
+          "ganador": "Infante"
         },
         {
           "mesa": 5,
           "jugador_a": "Carlos Orellana",
-          "jugador_b": "jack1989",
-          "resultado": "Pendiente"
+          "jugador_b": "jakc1989",
+          "resultado": "46 – 47 · Ganador: jakc1989",
+          "vp_a": 46,
+          "vp_b": 47,
+          "ganador": "jakc1989"
         },
         {
           "mesa": 6,
           "jugador_a": "Kristoffer Espinoza",
           "jugador_b": "Aristo Plays",
-          "resultado": "Pendiente"
+          "resultado": "100 – 34 · Ganador: Kristoffer Espinoza",
+          "vp_a": 100,
+          "vp_b": 34,
+          "ganador": "Kristoffer Espinoza"
         },
         {
           "mesa": 7,
           "jugador_a": "Wizard Izzet",
           "jugador_b": "DavidTheGreen",
-          "resultado": "Pendiente"
+          "resultado": "81 – 79 · Ganador: Wizard Izzet",
+          "vp_a": 81,
+          "vp_b": 79,
+          "ganador": "Wizard Izzet"
         },
         {
           "mesa": 8,
           "jugador_a": "Pipe004",
           "jugador_b": "DonDiego",
-          "resultado": "Pendiente"
+          "resultado": "43 – 100 · Ganador: DonDiego",
+          "vp_a": 43,
+          "vp_b": 100,
+          "ganador": "DonDiego"
         },
         {
           "mesa": 9,
           "jugador_a": "Flan X Agan",
           "jugador_b": "TMONKEY",
+          "resultado": "70 – 30 · Ganador: Flan X Agan",
+          "vp_a": 70,
+          "vp_b": 30,
+          "ganador": "Flan X Agan"
+        }
+      ]
+    },
+    {
+      "ronda": 4,
+      "estado": "En curso",
+      "partidas": [
+        {
+          "mesa": 1,
+          "jugador_a": "Aristo Plays",
+          "jugador_b": "DonDiego",
+          "resultado": "Pendiente"
+        },
+        {
+          "mesa": 2,
+          "jugador_a": "Gerardo Cruz",
+          "jugador_b": "Flan X Agan",
+          "resultado": "Pendiente"
+        },
+        {
+          "mesa": 3,
+          "jugador_a": "AltairVanRiessen",
+          "jugador_b": "DavidTheGreen",
+          "resultado": "Pendiente"
+        },
+        {
+          "mesa": 4,
+          "jugador_a": "s3pt1muz",
+          "jugador_b": "TMONKEY",
+          "resultado": "Pendiente"
+        },
+        {
+          "mesa": 5,
+          "jugador_a": "Infante",
+          "jugador_b": "Kristoffer Espinoza",
+          "resultado": "Pendiente"
+        },
+        {
+          "mesa": 6,
+          "jugador_a": "Wizard Izzet",
+          "jugador_b": "Pipe004",
+          "resultado": "Pendiente"
+        },
+        {
+          "mesa": 7,
+          "jugador_a": "Overlordhobbystudio",
+          "jugador_b": "jakc1989",
+          "resultado": "Pendiente"
+        },
+        {
+          "mesa": 8,
+          "jugador_a": "Vozzloo",
+          "jugador_b": "LordCommander",
+          "resultado": "Pendiente"
+        },
+        {
+          "mesa": 9,
+          "jugador_a": "ArgosWH",
+          "jugador_b": "Carlos Orellana",
           "resultado": "Pendiente"
         }
       ]

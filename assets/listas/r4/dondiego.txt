@@ -1,0 +1,40 @@
+Orks Liga Narrativa (1,000 Points)
+
+Orks
+Brute Bosses and Da Big Hunt (2 Detachment Points)
+Purge the Foe
+Incursion (1,000 Points)
+
+Char2: 1x Beastboss (115 pts): Beast Snagga Klaw and Beastchoppa, Shoota
+Enhancement: Brutal But Kunnin' (+30 pts)
+Leading Beast Snagga Boyz[1]
+Char3: 1x Beastboss (85 pts): Beast Snagga Klaw and Beastchoppa, Shoota
+Leading Beast Snagga Boyz[2]
+Char4: 1x Beastboss on Squigosaur (160 pts): Warlord, Beastchoppa, Slugga, Squigosaur’s jaws, Thump Gun
+Enhancement: It Came From Da Drops (+20 pts)
+Char1: 1x Mozrog Skragbad (170 pts): Big Chompa’s Jaws, Gutrippa, Thump Gun
+Char5: 1x Painboss (60 pts): Beast Snagga Klaw
+Supporting Beast Snagga Boyz[1]
+
+20x Beast Snagga Boyz (160 pts)
+• 18x Beast Snagga Boy
+    16 with Choppa, Slugga
+    2 with Choppa, Slugga, Thump Gun
+• 2x Nob: 2 with Power Snappa, Slugga
+  Attached to Beastboss[1]
+  Attached to Painboss
+10x Beast Snagga Boyz (80 pts)
+• 9x Beast Snagga Boy
+    8 with Choppa, Slugga
+    1 with Choppa, Slugga, Thump Gun
+• 1x Nob: Power Snappa, Slugga
+  Attached to Beastboss[2]
+10x Beast Snagga Boyz (80 pts)
+• 9x Beast Snagga Boy
+    8 with Choppa, Slugga
+    1 with Choppa, Slugga, Thump Gun
+• 1x Nob: Power Snappa, Slugga
+
+20x Gretchin (90 pts): 20 with Grot Blasta, Scavenged Shivs
+
+Created with newrecruit.eu v39.17

@@ -1,0 +1,66 @@
+Hammer time  (990 Points)
+
+Genestealer Cults
+Biosanctic Broodsurge (2 Detachment Points)
+Take and Hold
+Incursion (1,000 Points)
+
+ATTACHED UNITS
+
+Attached unit 1
+
+Abominant (115 Points)
+  • Attached as: Leader (Character)
+  • 1x Power sledgehammer
+  • Enhancements: Predatory Instincts
+
+Aberrants (150 Points)
+  • Attached as: Bodyguard
+  • 1x Aberrant Hypermorph
+     ◦ 1x Aberrant weapons
+  • 4x Aberrant
+     ◦ 4x Aberrant weapons
+
+Attached unit 2
+
+Abominant (120 Points)
+  • Attached as: Leader (Character)
+  • 1x Power sledgehammer
+  • Enhancements: Biomorph Adaptation
+
+Aberrants (300 Points)
+  • Attached as: Bodyguard
+  • 1x Aberrant Hypermorph
+     ◦ 1x Aberrant weapons
+  • 9x Aberrant
+     ◦ 9x Aberrant weapons
+
+CHARACTERS
+
+Patriarch (85 Points)
+  • Warlord
+  • 1x Patriarch’s claws
+
+
+BATTLELINE
+
+Neophyte Hybrids (70 Points)
+  • 1x Neophyte Leader
+     ◦ 1x Autopistol
+     ◦ 1x Close combat weapon
+     ◦ 1x Hybrid firearm
+  • 9x Neophyte Hybrid
+     ◦ 9x Autopistol
+     ◦ 9x Close combat weapon
+     ◦ 1x Cult Icon
+     ◦ 1x Grenade launcher
+     ◦ 5x Hybrid firearm
+     ◦ 1x Mining laser
+     ◦ 1x Seismic cannon
+     ◦ 1x Webber
+
+OTHER DATASHEETS
+
+Purestrain Genestealers (150 Points)
+  • 10x Purestrain Genestealer
+     ◦ 10x Cult claws and talons
